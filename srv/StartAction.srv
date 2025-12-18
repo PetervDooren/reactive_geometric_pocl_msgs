@@ -1,0 +1,5 @@
+string name
+string object
+Area area
+---
+bool confirm
